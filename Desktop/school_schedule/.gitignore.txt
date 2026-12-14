@@ -1,0 +1,15 @@
+# Служебные файлы Python
+__pycache__/
+*.pyc
+
+# Файлы, созданные PyInstaller
+build/
+dist/
+*.spec
+
+# Данные программы 
+data.json
+
+# Настройки среды разработки
+.vscode/
+.idea/
